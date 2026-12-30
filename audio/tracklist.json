@@ -1,0 +1,52 @@
+[
+  {
+    "file": "./audio/Las Ligas Menores - Accidente.mp3",
+    "title": "Accidente",
+    "artist": "Las Ligas Menores"
+  },
+  {
+    "file": "./audio/Cocteau Twins - Bluebeard.mp3",
+    "title": "Bluebeard",
+    "artist": "Cocteau Twins"
+  },
+  {
+    "file": "./audio/Charli XCX - Wall of Sound.mp3",
+    "title": "Wall of Sound",
+    "artist": "Charli XCX"
+  },
+  {
+    "file": "./audio/Cocteau Twins - Evangeline.mp3",
+    "title": "Evangeline",
+    "artist": "Cocteau Twins"
+  },
+  {
+    "file": "./audio/El Michels Affair, Clairo - Anticipate.mp3",
+    "title": "Anticipate",
+    "artist": "El Michels Affair, Clairo"
+  },
+  {
+    "file": "./audio/Lush - I Have the Moon.mp3",
+    "title": "I Have the Moon",
+    "artist": "Lush"
+  },
+  {
+    "file": "./audio/Lush - Sweetness and Light.mp3",
+    "title": "Sweetness and Light",
+    "artist": "Lush"
+  },
+  {
+    "file": "./audio/The Marias - Heavy.mp3",
+    "title": "Heavy",
+    "artist": "The Marias"
+  },
+  {
+    "file": "./audio/Charli XCX - Always Everywhere.mp3",
+    "title": "Always Everywhere",
+    "artist": "Charli XCX"
+  },
+  {
+    "file": "./audio/Hayley Williams - Just A Lover.mp3",
+    "title": "Just A Lover",
+    "artist": "Hayley Williams"
+  }
+]

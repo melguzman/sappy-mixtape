@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'"
+    />
+    <title>Sappy Mixtape</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+  </head>
+  <body>
+    <div class="player">
+      <div class="details">
+        <div class="now-playing">No tracks detected!</div>
+        <div class="track-art"></div>
+        <div class="track-name"><span>Track Name Missing!</span></div>
+        <div class="track-artist">Artitst Name Missing!</div>
+      </div>
+
+      <div class="buttons">
+        <button
+          class="previous-track"
+          type="button"
+          aria-label="Previous track"
+        >
+          ⏮
+        </button>
+        <button
+          class="play-pause-track"
+          type="button"
+          aria-label="Play or pause track"
+        >
+          ▶
+        </button>
+        <button class="next-track" type="button" aria-label="Next track">
+          ⏭
+        </button>
+      </div>
+    </div>
+
+    <script src="audio-player.js"></script>
+  </body>
+</html>

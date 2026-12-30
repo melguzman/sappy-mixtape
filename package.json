@@ -1,0 +1,44 @@
+{
+  "name": "sappy-mixtape",
+  "version": "1.0.0",
+  "description": "A desktop mixtape app",
+  "main": "main.js",
+  "author": "Melissa Guzman",
+  "scripts": {
+    "start": "electron .",
+    "package:mac": "electron-builder --mac dmg --arm64",
+    "package:linux": "electron-builder --linux AppImage",
+    "package:windows": "electron-builder --win nsis"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.0.0",
+    "prettier": "3.10.3"
+  },
+  "build": {
+    "appId": "com.melissaguzman.sappymixtape",
+    "productName": "Sappy Mixtape",
+    "directories": {
+      "output": "installers"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "style.css",
+      "audio-player.js",
+      "audio/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "icon": "assets/mixtape-frame-1-enlarged.png"
+    },
+    "linux": {
+      "icon": "assets/mixtape-frame-1-enlarged.png"
+    },
+    "win": {
+      "icon": "assets/mixtape-frame-1-enlarged.png"
+    }
+  }
+}
